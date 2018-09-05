@@ -67,7 +67,7 @@ Response Example:
 		"educations": "xxx",
 		"business": "xxx",
 		"employment": "xxx",
-		"locations":"xx"，		
+		"locations": "xx",	
 		"update_time": "2018-06-14"
 	}]
 }
