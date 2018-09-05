@@ -57,7 +57,7 @@ Response Example:
 "per_page": 15,
 
 "result": [{
-		"url_token": xx",
+		"url_token": "mikolaj",
 		"user_name":"xx",
 		"gender": 1,
 		"voteup_count": 1000,
