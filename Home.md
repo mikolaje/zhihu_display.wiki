@@ -10,12 +10,11 @@
 
 >  POST [/api/v1/user/]()
 
-
+- Note: Present your token in your request's Authorization header
 #### 请求参数
 
 |参 数| 必 选 (Required)  | 类 型 |  说 明  |默认值  |
 |:----- |:-------|:-----|----- |----|
-|token|true|string|Authentication token bearing;Present your token in your request's Authorization header ||
 |url_token |false |string|请求的指定url_token ||
 |user_name|false|string|user name||
 |total_limit |false |int |返回所有的条目数限制|99999|
