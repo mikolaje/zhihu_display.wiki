@@ -34,7 +34,7 @@
 |status | int |返回结果状态。0：正常；1：错误。 |
 |update_time| date | 更新日期时间 |
 |url_token | string | url_token |
-|name | string |名字 |
+|result | list |返回结果数据|
 |voteup_count| int | 获得的赞数量|
 |thanked_count| int | 获得的感谢数量|
 
@@ -61,6 +61,7 @@ Response Example:
 		"user_name":"xx",
 		"gender": 1,
 		"voteup_count": 1000,
+                "thanked_count": 10,
 		"follower_count": 100,
 		"following_count": 99,
 		"answer_count": 10,
