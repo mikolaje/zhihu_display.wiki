@@ -49,7 +49,7 @@ Response Example:
 "status": 0,
 "url_token": "mikolaj",
 "user_name": "dennis",
-"total": 1
+"total": 1,
 "total_limit": 99999,
 "sortby": "voteup_count",
 "order": "desc",
