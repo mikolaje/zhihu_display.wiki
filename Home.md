@@ -18,7 +18,7 @@
 |url_token |false |string|请求的指定url_token ||
 |user_name|false|string|user name||
 |total_limit |false |int |返回所有的条目数限制|99999|
-|sortby|false|string|以哪个字段来排序|voteup_count|
+|sort_by|false|string|以哪个字段来排序|voteup_count|
 |order|false|string|排序顺序 (asc;  desc)|desc|
 |page|false|int|指定第几页|1|
 |per_page|false|int|每页记录数|15|
@@ -50,7 +50,7 @@ Response Example:
 "user_name": "dennis",
 "total": 1,
 "total_limit": 99999,
-"sortby": "voteup_count",
+"sort_by": "voteup_count",
 "order": "desc",
 "page": 1,
 "per_page": 15,
