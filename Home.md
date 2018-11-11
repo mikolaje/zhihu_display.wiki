@@ -39,7 +39,7 @@
 
 #### 接口示例
 
-> curl -H "Authorization: token OAUTH-TOKEN"    -d '{"token":"xxx", "url_token": "mikolaj"}'  [http://localhost.com/api/v1/user/]()
+> curl -H "Authorization: token OAUTH-TOKEN"    -d '{"url_token": "mikolaj"}'  [http://localhost.com/api/v1/user/]()
 
 Response Example:
 
